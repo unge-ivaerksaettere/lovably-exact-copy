@@ -12,7 +12,7 @@ export const EVENT = {
   end:   "2026-06-03T20:00:00+02:00",
   city: "København",
   attendees: 44,
-  lumaUrl: "https://luma.com/kki9jrdw",
+  lumaUrl: "https://luma.com/9vgu9myt",
   lumaEmbedSrc: "https://luma.com/embed/event/evt-RWdxgbFwyb8fPKp/simple",
 };
 

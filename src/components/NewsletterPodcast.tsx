@@ -3,7 +3,7 @@ import { Calendar } from "lucide-react";
 
 const NewsletterPodcast = () => {
   const handleEventSignup = () => {
-    window.open('https://lu.ma/evt-pXOKzm87fIcOR66', '_blank');
+    window.open('https://luma.com/9vgu9myt', '_blank');
   };
 
   return (
